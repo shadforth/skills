@@ -1,0 +1,14 @@
+{
+  "name": "shadforth",
+  "owner": {
+    "name": "shadforth"
+  },
+  "plugins": [
+    {
+      "name": "jacqui",
+      "source": "./",
+      "description": "Skills for understanding, reviewing and writing with Claude Code"
+    }
+  ],
+  "description": "Skills shadforth uses with Claude Code"
+}
